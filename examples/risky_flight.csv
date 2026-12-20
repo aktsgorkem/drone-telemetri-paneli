@@ -1,4 +1,4 @@
-zaman,enlem,boylam,irtifa,hiz,dikey_hiz,pil_yuzde,pil_volt,uydu
+time,lat,lon,alt,speed,vspeed,battery_percent,battery_voltage,satellites
 0.0,39.9334078,32.8597091,0.01,0.00,0.00,50.0,15.80,9
 0.5,39.9333941,32.8596946,0.00,0.00,0.00,49.9,15.80,9
 1.0,39.9333923,32.8596928,0.03,0.00,0.00,49.9,15.80,9

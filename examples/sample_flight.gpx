@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="drone-telemetri-paneli" xmlns="http://www.topografix.com/GPX/1/1">
-  <trk><name>Drone ucusu</name>
+<gpx version="1.1" creator="drone-telemetry-dashboard" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk><name>Drone flight</name>
     <trkseg>
       <trkpt lat="39.9334078" lon="32.8597091"><ele>0.0</ele><time>2026-01-01T00:00:00Z</time></trkpt>
       <trkpt lat="39.9333941" lon="32.8596946"><ele>0.0</ele><time>2026-01-01T00:00:00Z</time></trkpt>

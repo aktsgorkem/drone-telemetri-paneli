@@ -1,4 +1,4 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-kontrol_*.json
+checklist_*.json
