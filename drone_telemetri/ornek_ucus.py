@@ -7,7 +7,7 @@ import csv
 import random
 from math import cos, radians, hypot
 
-EV = (38.7569, 30.5387)       # Örnek koordinat (değiştirebilirsin)
+EV = (39.9334, 32.8597)       # Örnek koordinat: Ankara, Kızılay (kendi konumunla değiştirebilirsin)
 M_ENLEM = 1 / 111320.0        # 1 metre kaç derece enlem
 
 
