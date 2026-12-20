@@ -83,7 +83,3 @@ kontrol ediyor. Bu depodaki örnekler gerçek bir uçuştan değil, yerleşik ö
 
 Gerilim eğrisinden hücre sağlığı tahmini, birçok uçuşu birleştiren bir uçuş defteri (toplam saat, pil döngüsü),
 farklı yönlerdeki yer hızından rüzgâr tahmini ve Folium ile etkileşimli bir harita.
-
----
-*Bu bir öğrenme projesi. Claude adlı yapay zekâ asistanıyla birlikte yazdım ve her parçanın nasıl çalıştığını
-öğrenmek için kullanıyorum.*

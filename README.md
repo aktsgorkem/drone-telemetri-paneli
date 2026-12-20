@@ -84,7 +84,3 @@ not from a real flight.
 
 Estimating cell health from the voltage curve, a flight logbook that combines many flights (total hours,
 battery cycles), estimating wind from ground speed in different directions, and an interactive map with Folium.
-
----
-*This is a study project. I wrote it together with Claude, an AI assistant, and I'm using it to learn how
-each part works.*
